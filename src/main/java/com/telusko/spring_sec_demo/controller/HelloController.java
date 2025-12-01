@@ -8,14 +8,14 @@ import org.springframework.web.bind.annotation.RestController;
 public class HelloController {
 
     @GetMapping("hello")
-    public String greet(HttpServletRequest req){
+    public String greet(){
 
-        return "hello wolrd"+req.getSession().getId();
+        return "hello wolrd";
     }
 
     @GetMapping("about")
-    public String about(HttpServletRequest req){
+    public String about(){
 
-        return "aaa"+req.getSession().getId();
+        return "aaa";
     }
 }
